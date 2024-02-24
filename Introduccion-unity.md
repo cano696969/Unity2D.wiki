@@ -1,3 +1,36 @@
+<p align="center">  
+  <h2 align="center"> 🛠️ Unity 3D </h2>
+<p/>
+
+<p align="center">🎮 Unity 3D Desarrollo de videojuegos 🎮</p>
+
+<p align="center">
+Unity 3D es un potente motor de desarrollo de juegos y entorno de desarrollo integrado (IDE) que ha ganado una gran popularidad en la industria del desarrollo de videojuegos. 
+
+Con Unity 3D, los desarrolladores tienen la capacidad de crear juegos atractivos y visualmente impresionantes que pueden ejecutarse en diversas plataformas, incluyendo PC, consolas, dispositivos móviles y realidad virtual. Gracias a su capacidad para soportar la creación de juegos en 2D y 3D, Unity se adapta a una amplia gama de géneros y estilos.
+</p>
+
+<p align="center">
+  <a href="https://github.com/tu-usuario/tu-proyecto">
+    <img src="https://img.shields.io/badge/Lenguaje-C%23-blue?style=for-the-badge&logo=c-sharp" alt="Lenguaje">
+  </a>
+  <a href="https://github.com/tu-usuario/tu-proyecto">
+    <img src="https://img.shields.io/badge/Plataforma-Unity%203D-green?style=for-the-badge&logo=unity" alt="Plataforma">
+  </a>
+</p>
+
+## Syllabus
+
+- [**Introducción a Unity 3D**](#introducción-a-unity-3d)
+- [**Características Principales**](#características-principales)
+- [**Herramientas de Desarrollo**](#herramientas-de-desarrollo)
+- [**Scripting en C#**](#scripting-en-c)
+- [**Creación de Juegos en 2D y 3D**](#creación-de-juegos-en-2d-y-3d)
+- [**Distribución Multiplataforma**](#distribución-multiplataforma)
+- [**Comunidad y Recursos**](#comunidad-y-recursos)
+- [**Próximos Pasos**](#próximos-pasos)
+
+
 
 ## Scripting en C#
 
